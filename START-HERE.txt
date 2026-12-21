@@ -1,0 +1,12 @@
+UNCOMMEN LAMPS.lk
+
+1. Open UNCOMMEN-LAMPS-Preview.html in Safari or Chrome.
+   It contains the complete website, 100 catalogue entries across 10 style categories, the logo and included product images. The Tripod & Shelf floor lamp photo needs internet.
+
+2. Editable website files are in dist/. Editing and expansion instructions are in README.md.
+
+3. This is a working catalogue preview, not a live checkout. The .lk domain is not registered or connected by this package.
+
+4. Each design links to its original MakerWorld model. Commercial/image permissions and Ender 3 V3 SE production tests are still pending.
+
+5. Saved favourites and selections stay in the browser. Downloading a selection does not send an inquiry.

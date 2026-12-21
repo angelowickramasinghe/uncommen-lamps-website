@@ -1,0 +1,2569 @@
+[
+  {
+    "id": "2535327",
+    "url": "https://makerworld.com/en/models/2535327-bonsai-desk-lamp",
+    "originalTitle": "Bonsai Desk Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US65e552d55440e8/design/b90365fdb14c2c84.png",
+    "creator": "3D Paint Lab",
+    "originGroup": "bonsai",
+    "name": "Bonsai",
+    "image": "assets/lamp-2535327.webp",
+    "tags": [
+      "Table lamps",
+      "Organic forms",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Standard Digital File License — commercial permission required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Source lists an A1 mini profile; promising footprint candidate, still needs STL dimensions and Ender slicing verification. Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "sourceLicense": "Standard Digital File License",
+    "category": "Organic",
+    "lampTypes": [
+      "Table lamps",
+      "Desk lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "id": "711963",
+    "url": "https://makerworld.com/en/models/711963-lava-drop-lamp",
+    "originalTitle": "Lava Drop Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USc9b37859481bd0/design/2024-10-18_a2800ae0e55968.jpg",
+    "creator": "Maxx Design",
+    "originGroup": "lava",
+    "name": "Lava Drop",
+    "image": "assets/lamp-711963.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Standard Digital File License — commercial permission required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Source lists an A1 mini profile; promising footprint candidate, still needs STL dimensions and Ender slicing verification. Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "sourceLicense": "Standard Digital File License",
+    "hardwareNote": "Designer specifies LED Lamp Kit 001 and base model 13717; confirm exact kit supply and diffuser clearance.",
+    "category": "Geometric",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/3318187-aeolian-02-flared-pendant-lamp-ikea-strala",
+    "originalTitle": "Aeolian 02 | Flared Pendant Lamp IKEA STRÅLA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US7b3da404a6c922/design/99cb2b56ec6ffa40.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3318187",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Aeolian 02",
+    "image": "assets/lamp-3318187.webp",
+    "tags": [
+      "Pendant lamps",
+      "Waves & spirals"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3247157-aeolian-collection-wave-pendant-lamp-ikea-strala",
+    "originalTitle": "Aeolian Collection | Wave Pendant Lamp IKEA STRÅLA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USf1d3b86c4c6669/design/1f2a8262c0ab6475.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3247157",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Aeolian Wave",
+    "image": "assets/lamp-3247157.webp",
+    "tags": [
+      "Pendant lamps",
+      "Waves & spirals"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3074005-hikari-minimalist-japandi-table-lamp",
+    "originalTitle": "HIKARI – Minimalist Japandi Table Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US66ee6487ef4999/design/d7ba29ef9c4fbb81.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3074005",
+    "creator": "lightlabstudioeu",
+    "originGroup": "table",
+    "name": "Hikari",
+    "image": "assets/lamp-3074005.webp",
+    "tags": [
+      "Table lamps",
+      "Japandi",
+      "Pleated & ribbed",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1702818-lumea-a-modern-futuristic-prism-lamp-no-ams",
+    "originalTitle": "Lumea | A Modern Futuristic Prism Lamp | NO AMS",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US17fd49eace981d/design/2025-08-15_0e8cd8696d35e8.gif?x-oss-process=image/resize,w_400/format,jpeg",
+    "id": "1702818",
+    "creator": "Mike.stl",
+    "originGroup": "table",
+    "name": "Lumea Prism",
+    "image": "assets/lamp-1702818.webp",
+    "tags": [
+      "Table lamps",
+      "Geometric",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2822094-dune-lamp",
+    "originalTitle": "Dune lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US11c052648c238c/design/ebdfb4acdffc5188.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2822094",
+    "creator": "pada_prints",
+    "originGroup": "table",
+    "name": "Dune",
+    "image": "assets/lamp-2822094.webp",
+    "tags": [
+      "Table lamps",
+      "Waves & spirals",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2931665-softglow-modern-table-lamp",
+    "originalTitle": "SoftGlow Modern Table Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USc7793d07d2489b/design/ade6ab3b8beab5fb.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2931665",
+    "creator": "MartinRimerS",
+    "originGroup": "table",
+    "name": "Softglow",
+    "image": "assets/lamp-2931665.webp",
+    "tags": [
+      "Table lamps",
+      "Pleated & ribbed",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Desk lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1791363-pleat-table-lamp-for-ikea-strala-cord-set",
+    "originalTitle": "PLEAT - Table Lamp for IKEA STRÅLA Cord Set",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US10f5dfa5f001a9/design/2025-09-13_70f168b9aac698.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1791363",
+    "creator": "matt",
+    "originGroup": "lamps",
+    "name": "Pleat",
+    "image": "assets/lamp-1791363.webp",
+    "tags": [
+      "Table lamps",
+      "Pleated & ribbed",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1202672-diana-2-twisted-spiral-lampshade",
+    "originalTitle": "Diana 2 - Twisted spiral lampshade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US4fac9837c73f7f/design/2025-03-12_38f831be4f04f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1202672",
+    "creator": "archimaker",
+    "originGroup": "lamps",
+    "name": "Diana 02",
+    "image": "assets/lamp-1202672.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1303122-ikea-strala-wobble-spiral-lamp",
+    "originalTitle": "IKEA Strala Wobble Spiral Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USc90aed03e2a856/design/2025-04-09_252c300927759.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1303122",
+    "creator": "adyskyy",
+    "originGroup": "lamps",
+    "name": "Wobble Spiral",
+    "image": "assets/lamp-1303122.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1097543-ikea-strala-spiral-wave-lamp",
+    "originalTitle": "IKEA Strala Spiral Wave Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USfa4946a8538296/design/2025-02-15_368f684bc39d3.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1097543",
+    "creator": "adyskyy",
+    "originGroup": "lamps",
+    "name": "Spiral Wave",
+    "image": "assets/lamp-1097543.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1220658-modern-copper-led-lamp",
+    "originalTitle": "Modern Copper LED Lamp ",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US69b02092fb50f0/design/2025-10-20_d5eed8e864a47.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1220658",
+    "creator": "Schnitzel",
+    "originGroup": "table",
+    "name": "Copper",
+    "image": "assets/lamp-1220658.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2746379-mini-desk-lamp-ikea-strala-e14",
+    "originalTitle": "Mini Desk Lamp (IKEA STRÅLA E14)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USbc9db23cdc2a32/design/6d8f2872ca1d2830.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2746379",
+    "creator": "Milumi",
+    "originGroup": "table",
+    "name": "Mini Globe",
+    "image": "assets/lamp-2746379.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Desk lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1532481-table-lamp-with-tripod",
+    "originalTitle": "Table Lamp - with Tripod",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US6acbe7f28bf395/design/8aa1045f114f9851.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1532481",
+    "creator": "JANBERRY DESIGN",
+    "originGroup": "table",
+    "name": "Tripod",
+    "image": "assets/lamp-1532481.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/895479-minimalist-twisted-table-lamp-design",
+    "originalTitle": "Minimalist Twisted Table Lamp Design",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US5ecf646786cd4a/design/2024-12-20_3fa1968e2b2c38.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "895479",
+    "creator": "Novera Studio",
+    "originGroup": "table",
+    "name": "Minimal Twist",
+    "image": "assets/lamp-895479.webp",
+    "tags": [
+      "Table lamps",
+      "Waves & spirals",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2286884-organic-spiral-lamp-for-led-kit-001",
+    "originalTitle": "Organic Spiral Lamp for LED-Kit-001",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US2d0f94aa26734/design/2739c1309e45c9fd.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2286884",
+    "creator": "NasBros",
+    "originGroup": "table",
+    "name": "Organic Spiral",
+    "image": "assets/lamp-2286884.webp",
+    "tags": [
+      "Table lamps",
+      "Waves & spirals",
+      "Organic forms",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2482563-alora-lampkit-version",
+    "originalTitle": "Alora - LampKit Version",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US667ae75164c07a/design/b8bfe3c6fcf27d67.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2482563",
+    "creator": "JustPrintIt",
+    "originGroup": "table",
+    "name": "Alora",
+    "image": "assets/lamp-2482563.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2628872-design-lamp-balance",
+    "originalTitle": "设计灯-衡",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USbba1d129e07bd0/design/3cdb9ea171c38720.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2628872",
+    "creator": "GUYI DESIGN",
+    "originGroup": "table",
+    "name": "Balance",
+    "image": "assets/lamp-2628872.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2462175-oculus-modern-orbit-table-lamp",
+    "originalTitle": "Oculus - Modern Orbit Table Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USea1197d804ab9/design/a14f2fe4e057a592.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2462175",
+    "creator": "SN Selected",
+    "originGroup": "table",
+    "name": "Oculus",
+    "image": "assets/lamp-2462175.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2990423-seacoral-light-lamp",
+    "originalTitle": "SeaCoral Light Lamp ",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US51a3ccc8f2cb69/design/a3d2ffce9fd7046b.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2990423",
+    "creator": "Naqash",
+    "originGroup": "table",
+    "name": "SeaCoral",
+    "image": "assets/lamp-2990423.webp",
+    "tags": [
+      "Table lamps",
+      "Organic forms",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1419433-modern-lampada-space-age-table-lamp",
+    "originalTitle": "Modern Lampada – Space Age Table Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US72e543d4cf7e67/design/2025-05-18_dbd09a86a191c8.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1419433",
+    "creator": "Cipriani 3Design Studio",
+    "originGroup": "table",
+    "name": "Lampada",
+    "image": "assets/lamp-1419433.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/3275368-layer-modular-led-lamp-led-kit-001",
+    "originalTitle": "LAYER – Modulare LED-Lampe LED Kit 001",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US40fe4a59e91434/design/ec87fcc312bd5f5d.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3275368",
+    "creator": "lightlabstudioeu",
+    "originGroup": "table",
+    "name": "Layer",
+    "image": "assets/lamp-3275368.webp",
+    "tags": [
+      "Table lamps",
+      "Pleated & ribbed",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1470828-table-lamp-with-bionic-pattern",
+    "originalTitle": "Table Lamp - with Bionic Pattern",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US48b0b53af6420b/design/2026-01-20_e68963de4a33.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1470828",
+    "creator": "JANBERRY DESIGN",
+    "originGroup": "table",
+    "name": "Bionic Tripod",
+    "image": "assets/lamp-1470828.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2952706-aro-desk-lamp",
+    "originalTitle": "ARO - Desk Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USfacd61df32e046/design/5b7f7e28b00e3190.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2952706",
+    "creator": "SHB",
+    "originGroup": "table",
+    "name": "Aro",
+    "image": "assets/lamp-2952706.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Desk lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1755463-twisted-lamp-led-kit-001-esthetic",
+    "originalTitle": "Twisted Lamp Led Kit 001 esthetic",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US4306a96931ae41/design/2025-09-01_5c33e2e9e01fa.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1755463",
+    "creator": "Johannes",
+    "originGroup": "table",
+    "name": "Twist",
+    "image": "assets/lamp-1755463.webp",
+    "tags": [
+      "Table lamps",
+      "Waves & spirals",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1890515-night-watchers-lamp-set-led-kit-001",
+    "originalTitle": "Night Watchers Lamp Set - LED KIT 001",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US1c52e8d0c4fce7/design/2025-10-14_32c5102092c99.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1890515",
+    "creator": "T.H Made",
+    "originGroup": "table",
+    "name": "Night Watchers",
+    "image": "assets/lamp-1890515.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2461613-cavo",
+    "originalTitle": "cavo",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US98aa912b08b503/design/bfdf87b160cf2b20.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2461613",
+    "creator": "JustPrintIt",
+    "originGroup": "table",
+    "name": "Cavo",
+    "image": "assets/lamp-2461613.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1675982-futura-table-desk-lamp",
+    "originalTitle": "\"Futura\" - Table/Desk Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US7fe69fefebc222/design/2025-08-09_236f0f68945408.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1675982",
+    "creator": "3D Printed Art UK",
+    "originGroup": "table",
+    "name": "Futura",
+    "image": "assets/lamp-1675982.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Desk lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2175648-led-kit-001-super-fast-print-lamp-55-mins-30g",
+    "originalTitle": "LED Kit 001 SUPER Fast Print Lamp 55 Mins 30g  ",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US2b6aa63b0343d9/design/2025-12-30_4d24e581d0aed8.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2175648",
+    "creator": "Cipriani 3Design Studio",
+    "originGroup": "table",
+    "name": "Fast Glow",
+    "image": "assets/lamp-2175648.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/3179206-lumina-001-led-kit",
+    "originalTitle": "LUMINA – 001 LED Kit",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USc91c297e887d71/design/b36fddc97524c3cc.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3179206",
+    "creator": "lightlabstudioeu",
+    "originGroup": "table",
+    "name": "Lumina",
+    "image": "assets/lamp-3179206.webp",
+    "tags": [
+      "Table lamps",
+      "Pleated & ribbed",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2642017-minimalistic-table-lamp-modern-elegant-light",
+    "originalTitle": "Minimalistic Table Lamp – modern & elegant light",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US6e54221e7e55a8/design/a042768168a2129a.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2642017",
+    "creator": "JANBERRY DESIGN",
+    "originGroup": "table",
+    "name": "Minimal Table",
+    "image": "assets/lamp-2642017.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2934195-the-ember-nest",
+    "originalTitle": "The Ember Nest",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US5baa444d65e535/design/a1be113875459392.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2934195",
+    "creator": "Mesh",
+    "originGroup": "table",
+    "name": "Ember Nest",
+    "image": "assets/lamp-2934195.webp",
+    "tags": [
+      "Table lamps",
+      "Organic forms",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/909978-floor-lamp-with-shelf",
+    "originalTitle": "Floor lamp with shelf",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/DSM00000000909978/design/2024-12-18_mj0okpvitf9d.jpg?x-oss-process=image%2Fresize%2Cw_1000%2Fformat%2Cwebp",
+    "id": "909978",
+    "creator": "Félix",
+    "originGroup": "MakerWorld image search",
+    "name": "Tripod & Shelf",
+    "image": "https://makerworld.bblmw.com/makerworld/model/DSM00000000909978/design/2024-12-18_mj0okpvitf9d.jpg?x-oss-process=image%2Fresize%2Cw_1000%2Fformat%2Cwebp",
+    "tags": [
+      "Floor lamps",
+      "Scandinavian",
+      "Tripod",
+      "Shelf"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld photograph hosted by MakerWorld; needs an internet connection. Image usage rights to confirm.",
+    "fitNote": "Source candidate only. Wooden poles, shelf and electrical hardware are separate assembly requirements. Download and measure the original printed connector parts and check Ender 3 V3 SE slicing before production. No printer compatibility or full assembly certification yet.",
+    "category": "Scandinavian",
+    "hardwareNote": "Floor-standing assembly with separate wooden poles and shelf. Confirm every component, stability, cable routing and fitting from the original instructions.",
+    "lampTypes": [
+      "Floor lamps"
+    ],
+    "assemblyLabel": "Floor lamp concept · wood and hardware required"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2894642-aura-lamp-modern-ambient-table-lamp-kit-001",
+    "originalTitle": "Aura Lamp – Modern Ambient Table Lamp (Kit 001)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US6f80c58c117815/design/41648963c79acda0.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2894642",
+    "creator": "PTS",
+    "originGroup": "table",
+    "name": "Aura",
+    "image": "assets/lamp-2894642.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1980367-rattan-cane-webbing-lamp-pendant-or-standing",
+    "originalTitle": "Rattan Cane Webbing Lamp -  Pendant or standing",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US4073b8e4d05969/design/2025-11-10_005a423d1f5e3.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1980367",
+    "creator": "T.H Made",
+    "originGroup": "table",
+    "name": "Rattan Cane",
+    "image": "assets/lamp-1980367.webp",
+    "tags": [
+      "Table lamps",
+      "Pendant lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades",
+      "Bedside & ambient"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1944674-lumea-a-sculpted-table-light",
+    "originalTitle": "Lumea | a sculpted table light",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US5e277b1a1ad6b5/design/2025-10-31_084145be3cf3a.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1944674",
+    "creator": "Meesie3D",
+    "originGroup": "table",
+    "name": "Lumea Sculpted",
+    "image": "assets/lamp-1944674.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/766534-night-lamp-aras",
+    "originalTitle": "Night Lamp ARAS",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USd8adcb3c15b316/design/2024-11-07_bf9dce12d17af.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "766534",
+    "creator": "Tuncer",
+    "originGroup": "table",
+    "name": "Aras",
+    "image": "assets/lamp-766534.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1299361-led-lamp-kit-001",
+    "originalTitle": "LED Lamp - Kit 001",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US539cd3254c8684/design/2025-04-08_adadd63f5908d8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1299361",
+    "creator": "Andy’s Design",
+    "originGroup": "table",
+    "name": "Ambient 001",
+    "image": "assets/lamp-1299361.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2629640-sines-lamp",
+    "originalTitle": "sines • lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US458befa93f3e7e/design/61888e68eb795029.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2629640",
+    "creator": "h3li0",
+    "originGroup": "table",
+    "name": "Sines",
+    "image": "assets/lamp-2629640.webp",
+    "tags": [
+      "Table lamps",
+      "Waves & spirals",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2490135-led-kit-001-kohaku-minimal-washi-table-lamp",
+    "originalTitle": "Led Kit 001 KŌHAKU – Minimal Washi Table Lamp ",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USec1173d44a4ade/design/24f32eba49750c0e.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2490135",
+    "creator": "Cipriani 3Design Studio",
+    "originGroup": "table",
+    "name": "Kōhaku",
+    "image": "assets/lamp-2490135.webp",
+    "tags": [
+      "Table lamps",
+      "Japandi",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/3078153-ember-lamp",
+    "originalTitle": "EMBER Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US3973e70b741405/design/e3958b7c9b488323.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3078153",
+    "creator": "lightlabstudioeu",
+    "originGroup": "table",
+    "name": "Ember",
+    "image": "assets/lamp-3078153.webp",
+    "tags": [
+      "Table lamps",
+      "Organic forms",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/1254447-elumara-desk-lamp",
+    "originalTitle": "Elumara desk lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US62de86a7db790d/design/2025-03-27_540b58067861d8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1254447",
+    "creator": "3dben",
+    "originGroup": "table",
+    "name": "Elumara",
+    "image": "assets/lamp-1254447.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "lampTypes": [
+      "Table lamps",
+      "Desk lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2226692-axis-a-modern-futuristic-screwing-lamp-no-ams",
+    "originalTitle": "Axis | A Modern Futuristic Screwing Lamp | NO AMS ",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USa6287d918ee8ce/design/2026-01-10_361b9c60f662f8.gif?x-oss-process=image/resize,w_400/format,jpeg",
+    "id": "2226692",
+    "creator": "Mike.stl",
+    "originGroup": "table",
+    "name": "Axis",
+    "image": "assets/lamp-2226692.webp",
+    "tags": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "lampTypes": [
+      "Table lamps",
+      "Bedside & ambient"
+    ],
+    "assemblyLabel": "Lighting concept · specifications to confirm"
+  },
+  {
+    "url": "https://makerworld.com/en/models/2277542-ribbed-wall-sconce",
+    "originalTitle": "Ribbed Wall Sconce",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US36b7024df0f9df/design/d3616c49b214d348.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2277542",
+    "creator": "Marte Strand",
+    "originGroup": "table",
+    "name": "Ribbed Sconce",
+    "image": "assets/lamp-2277542.webp",
+    "tags": [
+      "Table lamps",
+      "Wall lights",
+      "Pleated & ribbed",
+      "Bedside & ambient"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Wall light concept · fitting to confirm",
+    "lampTypes": [
+      "Wall lights",
+      "Bedside & ambient"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3371050-aeolian-03-sculptural-pendant-lamp-ikea-strala",
+    "originalTitle": "Aeolian 03 | Sculptural Pendant Lamp IKEA STRÅLA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US51ad947980d76/design/2577c6e942052796.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3371050",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Aeolian 03",
+    "image": "assets/lamp-3371050.webp",
+    "tags": [
+      "Pendant lamps",
+      "Waves & spirals"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3588417-enso-sugegasa-straw-hat-lamp-for-ikea-strala",
+    "originalTitle": "Enso Sugegasa | Straw Hat Lamp for IKEA STRALA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USfc5c4f42574bdd/design/c49656e8ba8f93e0.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3588417",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Enso Sugegasa",
+    "image": "assets/lamp-3588417.webp",
+    "tags": [
+      "Japandi",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2891558-scandi-style-fluted-wall-lamp-fits-ikea-strala",
+    "originalTitle": "Scandi-Style Fluted Wall Lamp – Fits IKEA STRÅLA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USc93816257527c3/design/7fabe03acbf2daf2.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2891558",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Scandi Fluted",
+    "image": "assets/lamp-2891558.webp",
+    "tags": [
+      "Wall lights",
+      "Pleated & ribbed"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Wall light concept · fitting to confirm",
+    "lampTypes": [
+      "Wall lights"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1952908-ikea-floor-lamp-shade-japan-inspired-a1-mini",
+    "originalTitle": "Ikea Floor Lamp Shade / Japan inspired - A1 Mini",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USa4d97c66a7a065/design/2025-11-02_54c40ea7a147a.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1952908",
+    "creator": "JapanFusion",
+    "originGroup": "lamps",
+    "name": "Japan Shade",
+    "image": "assets/lamp-1952908.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Floor lamp shade · base/stand separate",
+    "lampTypes": [
+      "Floor lamps",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1663713-japandi-style-lampshade-for-ikea-sunneby",
+    "originalTitle": "Lampenschirm im Japandi Stil für IKEA Sunneby",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US4a2ee133fadc9/design/2025-08-02_14949d1f1cf82.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1663713",
+    "creator": "aglo_3D",
+    "originGroup": "lamps",
+    "name": "Japandi Shade",
+    "image": "assets/lamp-1663713.webp",
+    "tags": [
+      "Pendant lamps",
+      "Japandi"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1266182-pendant-lamp-shade",
+    "originalTitle": "Pendant Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US4b5af8ca33c526/design/2025-03-30_e2562a3a9774f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1266182",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Pendant Shade",
+    "image": "assets/lamp-1266182.webp",
+    "tags": [
+      "Pendant lamps"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3263518-shoji-kumiko-light-shade-bulb-shippo",
+    "originalTitle": "SHOJI - Kumiko Light Shade (Bulb Shippo)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USead63cece938d8/design/780f792dbe8996fa.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3263518",
+    "creator": "KUMIKAGE",
+    "originGroup": "lamps",
+    "name": "Shoji · Bulb Shippo",
+    "image": "assets/lamp-3263518.webp",
+    "tags": [
+      "Japandi",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2931499-kumiko-lampshade-by-foxwood",
+    "originalTitle": "Kumiko Lampshade By Foxwood",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US9016e35299090a/design/bbe9859a17489a56.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2931499",
+    "creator": "Foxwood",
+    "originGroup": "lamps",
+    "name": "Kumiko · Foxwood",
+    "image": "assets/lamp-2931499.webp",
+    "tags": [
+      "Japandi",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1101296-ikea-strala-straight-wave-lamp",
+    "originalTitle": "IKEA Strala Straight Wave Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US3eb8a276ab801c/design/2025-02-21_ebf3e8853a11.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1101296",
+    "creator": "adyskyy",
+    "originGroup": "lamps",
+    "name": "Straight Wave",
+    "image": "assets/lamp-1101296.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1206248-organic-lamp-shade-vase-mode",
+    "originalTitle": "Organic Lamp Shade (vase mode)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb3248ea6f304e9/design/2025-03-13_c75aa13f08d08.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1206248",
+    "creator": "S.Corp.",
+    "originGroup": "lamps",
+    "name": "Organic Shade",
+    "image": "assets/lamp-1206248.webp",
+    "tags": [
+      "Organic forms",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1339232-modern-minimalist-lamp-for-ikea-strala",
+    "originalTitle": "moderne schlichte Lampe für IKEA Strala",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US1460bf2500a4c1/design/2025-04-20_5a01e62df12ef8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1339232",
+    "creator": "Super_Laserkatz",
+    "originGroup": "lamps",
+    "name": "Minimal Strala",
+    "image": "assets/lamp-1339232.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2330956-spiralglow-led-lamp-shade",
+    "originalTitle": "SpiralGlow LED Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USe4175dd1743f99/design/43c1ce9d54c0d33d.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2330956",
+    "creator": "LATTICE GLOW",
+    "originGroup": "lamps",
+    "name": "Spiralglow",
+    "image": "assets/lamp-2330956.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2477383-procedural-spiral-lampshade-with-modern-stand",
+    "originalTitle": "Procedural Spiral Lampshade with Modern Stand",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USd7c1c405a88f54/design/e5fd5bd83b1b0e0a.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2477383",
+    "creator": "Hasib",
+    "originGroup": "lamps",
+    "name": "Procedural Spiral",
+    "image": "assets/lamp-2477383.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/728959-wave-lampshade-for-ikea-tvarhand",
+    "originalTitle": "Wave Lampshade for Ikea TVÄRHAND",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USd6ade3c7fe329b/design/2024-10-25_bf91d1ae889cd.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "728959",
+    "creator": "boksbox",
+    "originGroup": "lamps",
+    "name": "Wave",
+    "image": "assets/lamp-728959.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3217707-petal-pendant-lamp-shade",
+    "originalTitle": "Petal Pendant Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb57f1079a1426b/design/897d62c5c296dd66.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3217707",
+    "creator": "Akseli",
+    "originGroup": "lamps",
+    "name": "Petal",
+    "image": "assets/lamp-3217707.webp",
+    "tags": [
+      "Pendant lamps",
+      "Organic forms"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1803049-basket-weave-lamp-e14-ikea-strala-e27",
+    "originalTitle": "Lampe mit Korbstruktur (E14 IKEA Strala & E27)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US2f9053cdbf0926/design/2025-09-17_3e6c380df1d2f8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1803049",
+    "creator": "Super_Laserkatz",
+    "originGroup": "lamps",
+    "name": "Basket Weave",
+    "image": "assets/lamp-1803049.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/209165-wave-shade-v2-for-wave-lamp",
+    "originalTitle": "Wave shade V2 for wave lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USea01ceabc7e537/design/2024-02-27_b82851fcfc66d.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "209165",
+    "creator": "HorakCNC",
+    "originGroup": "lamps",
+    "name": "Wave 02",
+    "image": "assets/lamp-209165.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1206474-luma-shade",
+    "originalTitle": "LUMA shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US8f0777b3bdee21/design/2025-03-13_62479ed7c3fe1.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1206474",
+    "creator": "MarkDeco",
+    "originGroup": "lamps",
+    "name": "Luma",
+    "image": "assets/lamp-1206474.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1821883-slatted-lamp-shade",
+    "originalTitle": "Slatted Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USdf9c03755dc0da/design/2025-09-23_99fea0eab58d4.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1821883",
+    "creator": "Jerald",
+    "originGroup": "lamps",
+    "name": "Slatted",
+    "image": "assets/lamp-1821883.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1100273-ikea-strala-smooth-spiral-lamp",
+    "originalTitle": "IKEA Strala Smooth Spiral Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USc15f6025b43600/design/2025-02-21_2072ef42f0372.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1100273",
+    "creator": "adyskyy",
+    "originGroup": "lamps",
+    "name": "Smooth Spiral",
+    "image": "assets/lamp-1100273.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2239767-parametric-ribbed-pendant-lampshade",
+    "originalTitle": "Parametric \"Ribbed\" Pendant Lampshade ",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USa505f0e95eb7e9/design/2026-01-13_1865ee0aafbe48.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2239767",
+    "creator": "Cipriani 3Design Studio",
+    "originGroup": "lamps",
+    "name": "Parametric Ribbed",
+    "image": "assets/lamp-2239767.webp",
+    "tags": [
+      "Pendant lamps",
+      "Pleated & ribbed"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3263506-shoji-kumiko-light-shade-sanjyu-bishi",
+    "originalTitle": "SHOJI - Kumiko Light Shade (Sanjyu-Bishi)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US4b0181eb8b963e/design/bbb35a7f9942dc12.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3263506",
+    "creator": "KUMIKAGE",
+    "originGroup": "lamps",
+    "name": "Shoji · Sanjyu-Bishi",
+    "image": "assets/lamp-3263506.webp",
+    "tags": [
+      "Japandi",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1671536-gela-mesh-lamp-shade-e14-e27-scalable",
+    "originalTitle": "Gela – Mesh Lamp Shade (E14, E27, Scalable)",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb4310a2d9fd0e3/design/2025-08-05_f9366bbe36aa98.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1671536",
+    "creator": "YY the panjang",
+    "originGroup": "lamps",
+    "name": "Gela",
+    "image": "assets/lamp-1671536.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2445322-morph-sculpted-flow-lampshade-for-ikea-strala",
+    "originalTitle": "Morph Sculpted Flow Lampshade for IKEA STRALA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US6237190c3b3c42/design/b4d06c64275a1e12.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2445322",
+    "creator": "Ikigaiform",
+    "originGroup": "lamps",
+    "name": "Morph",
+    "image": "assets/lamp-2445322.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2911321-rhombus-lamp-shade-led-lamp-kit-001-small",
+    "originalTitle": "Rhombus Lamp Shade LED Lamp Kit 001  Small",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb15b94719b2dd9/design/0decfe4fcb6bc68a.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2911321",
+    "creator": "Franken 3D",
+    "originGroup": "lamps",
+    "name": "Rhombus Mini",
+    "image": "assets/lamp-2911321.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/21964-onion-lamp-shade",
+    "originalTitle": "Onion Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/DSM00000000021964/design/2023-09-26_i78fmh4691r5.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "21964",
+    "creator": "mocodroid",
+    "originGroup": "lamps",
+    "name": "Onion",
+    "image": "assets/lamp-21964.webp",
+    "tags": [
+      "Organic forms",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1596160-elegant-spiral-lamp-shade-e14-fast-mode-print",
+    "originalTitle": "Elegant Spiral Lamp Shade. E14, Fast Mode Print",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USd302e5d4b36b43/design/2025-07-11_56e6dfd8d4a9b.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1596160",
+    "creator": "Pumpanjol",
+    "originGroup": "lamps",
+    "name": "Elegant Spiral",
+    "image": "assets/lamp-1596160.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Waves & Spirals",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2821187-modern-e27-lampshades-no-supports",
+    "originalTitle": "Moderne E27 Lampenschirme ohne Supports",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USd4aa2a7e1ddcd/design/360249f7773892bd.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2821187",
+    "creator": "Romi 1202",
+    "originGroup": "lamps",
+    "name": "Modern E27",
+    "image": "assets/lamp-2821187.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/648811-modern-lamp-shade",
+    "originalTitle": "Modern lamp shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USd6623136978cf5/design/7097be2d0188034e.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "648811",
+    "creator": "3DM",
+    "originGroup": "lamps",
+    "name": "Modern Shade",
+    "image": "assets/lamp-648811.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1270733-ikea-strala-illusion-lamp",
+    "originalTitle": "IKEA Strala Illusion Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US82e1b0294e38ce/design/2025-03-31_18e9eabeee288.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1270733",
+    "creator": "adyskyy",
+    "originGroup": "lamps",
+    "name": "Illusion",
+    "image": "assets/lamp-1270733.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/922636-fractal-lamp-shade",
+    "originalTitle": "Fractal Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US3a8e95a33a72e9/design/2024-12-28_c775435288d34.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "922636",
+    "creator": "CairnFocus3d",
+    "originGroup": "lamps",
+    "name": "Fractal",
+    "image": "assets/lamp-922636.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1760257-rectangular-lampshade-with-basketweave-structure",
+    "originalTitle": "Rechteckiger Lampenschirm mit Korbstruktur",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US733522c31101fb/design/2025-09-03_ba5da32d1a70a8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1760257",
+    "creator": "Super_Laserkatz",
+    "originGroup": "lamps",
+    "name": "Rectangular Basketweave",
+    "image": "assets/lamp-1760257.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1305502-lamp-shade-tobi",
+    "originalTitle": "Lamp shade {TOBI}",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USaafdfabd506a5b/design/2025-04-10_e0bc02df41567.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1305502",
+    "creator": "BORSHCH",
+    "originGroup": "lamps",
+    "name": "Tobi",
+    "image": "assets/lamp-1305502.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1035882-lamp-shade-6-0-spiralvase",
+    "originalTitle": "Lamp Shade 6.0 - Spiralvase",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USebbfa8fed64323/design/6cda96aabf0c6f9a.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1035882",
+    "creator": "JANBERRY DESIGN",
+    "originGroup": "lamps",
+    "name": "Spiralvase 06",
+    "image": "assets/lamp-1035882.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1752730-nava-lampshade-clarity-meets-form",
+    "originalTitle": "Nava Lampenschirm – Klarheit trifft Form",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US94b80f5c398c33/design/2025-08-31_2a882e26f361e.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1752730",
+    "creator": "distinct.",
+    "originGroup": "lamps",
+    "name": "Nava",
+    "image": "assets/lamp-1752730.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/842004-modular-lamp-shade-19",
+    "originalTitle": "modular lamp shade 19",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US847d90c676acbb/design/2025-05-17_d37cecd4b5bc7.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "842004",
+    "creator": "Make.hasdai",
+    "originGroup": "lamps",
+    "name": "Modular 19",
+    "image": "assets/lamp-842004.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Sci-fi & Futuristic",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1266990-ikea-strala-woven-pattern-lamp",
+    "originalTitle": "IKEA Strala Woven Pattern Lamp",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US853c6c3e0061d/design/2025-03-30_a532e5d65861.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1266990",
+    "creator": "adyskyy",
+    "originGroup": "lamps",
+    "name": "Woven Pattern",
+    "image": "assets/lamp-1266990.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1025179-lamp-shade-4-0-spiralvase",
+    "originalTitle": "Lamp Shade 4.0 - Spiralvase",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US71aca2fb7ea4f/design/e0d89ff7120b55e7.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1025179",
+    "creator": "JANBERRY DESIGN",
+    "originGroup": "lamps",
+    "name": "Spiralvase 04",
+    "image": "assets/lamp-1025179.webp",
+    "tags": [
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1641370-ikea-hemma-havsdjup-minimalist-lamp-shade",
+    "originalTitle": "Ikea HEMMA / HAVSDJUP Minimalist lamp shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US3a1bce77c74e3d/design/2025-07-26_88037dd7c9a85.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1641370",
+    "creator": "Monsieur Cordonnier",
+    "originGroup": "lamps",
+    "name": "Hemma Minimal",
+    "image": "assets/lamp-1641370.webp",
+    "tags": [
+      "Pendant lamps"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2655433-triangular-retro-lampshade-with-basket-weave-textu",
+    "originalTitle": "Dreieckiger Retro Lampenschirm mit Korbstruktur",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US9ec985e51485e5/design/4e21b753dbf2b169.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2655433",
+    "creator": "Super_Laserkatz",
+    "originGroup": "lamps",
+    "name": "Triangular Basketweave",
+    "image": "assets/lamp-2655433.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2437018-lamp-shade-spiral-ribbed",
+    "originalTitle": "Lamp Shade - Spiral ribbed",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US57bfa6d6d1bb09/design/983fef30f8483372.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2437018",
+    "creator": "EmeraldBrick",
+    "originGroup": "lamps",
+    "name": "Spiral Ribbed",
+    "image": "assets/lamp-2437018.webp",
+    "tags": [
+      "Pleated & ribbed",
+      "Waves & spirals",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2990969-simple-rectangular-lamp-with-basket-weave-structur",
+    "originalTitle": "Schlichte rechteckige Lampe mit Korbstruktur",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US277c4c4e254eae/design/a83ddfa297b4a0b6.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2990969",
+    "creator": "Super_Laserkatz",
+    "originGroup": "lamps",
+    "name": "Simple Basketweave",
+    "image": "assets/lamp-2990969.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2272734-ikea-s-strala-lamp-shade-deena",
+    "originalTitle": "IKEA's STRALA Lamp Shade - DEENA",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US7dd5353d69ed6d/design/2026-01-20_5561eb2f12a6b.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2272734",
+    "creator": "InDizzo",
+    "originGroup": "lamps",
+    "name": "Deena",
+    "image": "assets/lamp-2272734.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Scandinavian",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1215587-helix-shade",
+    "originalTitle": "HELIX shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USa4de14f83aaad2/design/2025-03-16_f1c62dd7315ad.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1215587",
+    "creator": "MarkDeco",
+    "originGroup": "lamps",
+    "name": "Helix",
+    "image": "assets/lamp-1215587.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/3305615-material-saving-pleated-lamp-cover-small-big",
+    "originalTitle": "Material-Saving Pleated Lamp Cover small / big",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/UScb0823a1a120f0/design/46a59d4da2ff3456.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "3305615",
+    "creator": "MarlonL",
+    "originGroup": "lamps",
+    "name": "Pleated Cover",
+    "image": "assets/lamp-3305615.webp",
+    "tags": [
+      "Pleated & ribbed",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/632388-geometric-polyhedral-lamp-shade",
+    "originalTitle": "Geometric Polyhedral Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US9e0b273e0e554a/design/2024-09-10_19ae4740f8a5f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "632388",
+    "creator": "Faran3D",
+    "originGroup": "lamps",
+    "name": "Polyhedral",
+    "image": "assets/lamp-632388.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1113226-curva-ikea-strimsav-lampshade",
+    "originalTitle": "Curva - IKEA STRIMSÄV Lampshade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb5fc4e4720e584/design/2025-02-15_028a6a84a6bbd.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1113226",
+    "creator": "Mr_GreenRose",
+    "originGroup": "lamps",
+    "name": "Curva",
+    "image": "assets/lamp-1113226.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Modern",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/899739-swirl-pendant-lamp-shade-e27-vase-mode",
+    "originalTitle": "Swirl Pendant Lamp Shade E27 Vase mode",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/UScbfcace0e544b1/design/2024-12-21_1867c4114dcad.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "899739",
+    "creator": "MNehm",
+    "originGroup": "lamps",
+    "name": "Swirl Pendant",
+    "image": "assets/lamp-899739.webp",
+    "tags": [
+      "Pendant lamps",
+      "Waves & spirals"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Architectural",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/938561-spherical-slatted-lamp-shade",
+    "originalTitle": "Spherical Slatted lamp shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb3b5d4631bae88/design/2025-01-01_1b5c5d03c44e3.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "938561",
+    "creator": "Kevyn 3D",
+    "originGroup": "lamps",
+    "name": "Slatted Sphere",
+    "image": "assets/lamp-938561.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Pleated & Ribbed",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2509923-minimalist-lampshade-for-standard-socket",
+    "originalTitle": "Minimalistischer Lampenschirm für Standardfassung",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USa30eaff4e587d5/design/1f1f39ac3bff08e4.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2509923",
+    "creator": "AJ-Crafted",
+    "originGroup": "lamps",
+    "name": "Minimal Shade",
+    "image": "assets/lamp-2509923.webp",
+    "tags": [
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Minimalist",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2768204-the-pleated-egg-lamp-parametric-vase-mode-pendant",
+    "originalTitle": "The Pleated Egg Lamp: Parametric Vase-Mode Pendant",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/US66847db15bcda2/design/cb75b4b4777a7883.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2768204",
+    "creator": "Timo",
+    "originGroup": "lamps",
+    "name": "Pleated Egg",
+    "image": "assets/lamp-2768204.webp",
+    "tags": [
+      "Pendant lamps",
+      "Pleated & ribbed",
+      "Organic forms"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Organic",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/2665682-kumiko-goma-lamp-shade-for-hanging-light",
+    "originalTitle": "Kumiko Goma Lamp Shade for Hanging Light",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USe08d0e85778a8b/design/b88e28b770b055c1.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "2665682",
+    "creator": "Wanduzer",
+    "originGroup": "lamps",
+    "name": "Kumiko Goma",
+    "image": "assets/lamp-2665682.webp",
+    "tags": [
+      "Pendant lamps",
+      "Japandi"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Japandi",
+    "assemblyLabel": "Pendant shade · cord/fitting separate",
+    "lampTypes": [
+      "Pendants",
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/169905-honeycomb-lamp-shade-for-bambu-lamp-kit-001",
+    "originalTitle": "Honeycomb Lamp Shade for Bambu Lamp Kit 001",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USb254c809f7cc09/design/2024-02-03_794e95de9628e.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "id": "169905",
+    "creator": "AshOcelot",
+    "originGroup": "lamps",
+    "name": "Honeycomb",
+    "image": "assets/lamp-169905.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1571400-lattice-lamp-shade",
+    "originalTitle": "Lattice Lamp Shade",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USccd2d5b765fa9d/design/2025-07-03_a7c5098f3be74.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1571400",
+    "creator": "tsandome",
+    "originGroup": "lamps",
+    "name": "Lattice",
+    "image": "assets/lamp-1571400.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  },
+  {
+    "url": "https://makerworld.com/en/models/1906014-rippled-geometric-lamp-light-shades",
+    "originalTitle": "Rippled & Geometric Lamp/Light Shades",
+    "sourceImage": "https://makerworld.bblmw.com/makerworld/model/USbba494a971b/design/2025-10-20_f818fca4529db.png?x-oss-process=image/resize,w_400/format,webp",
+    "id": "1906014",
+    "creator": "ApophisPrints",
+    "originGroup": "lamps",
+    "name": "Rippled Geometry",
+    "image": "assets/lamp-1906014.webp",
+    "tags": [
+      "Geometric",
+      "Sculptural shades"
+    ],
+    "availability": "Collection preview",
+    "price": null,
+    "licenseStatus": "Review required",
+    "printStatus": "Not tested on Ender 3 V3 SE",
+    "photoStatus": "Original MakerWorld listing image; usage rights to confirm",
+    "fitNote": "Measure each STL part and brim inside 220 × 220 × 250 mm; slice on the Ender 3 V3 SE profile. No compatibility certification yet.",
+    "category": "Geometric",
+    "assemblyLabel": "Decorative shade · base/fitting to confirm",
+    "lampTypes": [
+      "Lamp shades"
+    ]
+  }
+]
